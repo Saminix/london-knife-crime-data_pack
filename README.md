@@ -21,10 +21,13 @@ All files can be joined using the borough GSS code (`code`, e.g. `E09000033` = W
 - `borough` : borough name
 - `code` : borough GSS code
 - `count` : number of knife crime offences recorded that month
+- `young_victims` : Met "Knife Injury Victims (1-24)", monthly per borough, with 0 where none were recorded
+
 
 **population.csv**
 - `code`, `name` : borough GSS code and name
 - `mid2021` … `mid2025` : estimated resident population on 30 June of that year
+- `age1to24_2025` : residents aged 1–24, mid-2025 (ONS), summed from single-year ages
 
 **deprivation.csv**
 - `code`, `borough` : borough GSS code and name
