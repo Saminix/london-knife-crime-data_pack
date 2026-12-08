@@ -1,0 +1,8 @@
+row,Knife rate,Income,Employment,Health,Education,Barriers,Living
+Knife rate,1,0.62,0.71,0.68,0.31,0.46,0.57
+Income,0.62,1,0.9,0.73,0.75,0.83,0.11
+Employment,0.71,0.9,1,0.83,0.7,0.7,0.13
+Health,0.68,0.73,0.83,1,0.44,0.48,0.19
+Education,0.31,0.75,0.7,0.44,1,0.75,-0.32
+Barriers,0.46,0.83,0.7,0.48,0.75,1,0.03
+Living,0.57,0.11,0.13,0.19,-0.32,0.03,1
